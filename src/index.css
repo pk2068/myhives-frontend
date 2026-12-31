@@ -60,3 +60,7 @@ a {
   margin: 0 auto;
   padding: 48px 0;
 }
+
+section {
+  border: 1px solid black;
+}
